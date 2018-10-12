@@ -1,6 +1,6 @@
 This Wiki describes how to use the CHALET Version 0.1 release including builds and source code. 
 
-# Working with the source code
+# Working with the CHALET source code
 
 CHALET is built on top of [Unity3D 5.4.1](https://unity3d.com/) which is a powerful and widely used game development platform. A personal version of Unity3D is provided for free on their website. We further used three Assets that contain objects (e.g., cups, stove, human) provided at the link below:
 
@@ -14,7 +14,7 @@ These Assets were modified by us to make them interactive and usable. These chan
 
 If you don't know how to use Unity3D platform then [this](https://docs.unity3d.com/Manual/index.html) is a good place to start. You can also ask questions on the [Unity3D forum](https://forum.unity.com/). Unity3D uses C# programming language and all the programming logic for CHALET is provided using these C# scripts. These can be found inside Assets/Scripts. If you are not familiar with C# then this is a [good place to learn](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/).
  
-# Working with the builds
+# Working with the CHALET builds
 
 CHALET builds come in three different types:
 
@@ -24,6 +24,6 @@ CHALET builds come in three different types:
 
 3) **Socket Client:** Coming Soon
 
-# Using Text-To-Traj Crowdsourcing Platform
+# Working with the Text-To-Traj Crowdsourcing Platform
 
 Coming Soon
