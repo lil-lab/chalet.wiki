@@ -10,7 +10,7 @@ b) [Model of a Man](https://assetstore.unity.com/packages/3d/characters/humanoid
 
 c) [Model of a Woman](https://assetstore.unity.com/packages/3d/characters/humanoids/modern-female-professional-secretary-44429) available for free
 
-These Assets were modified by us to make them interactive and usable. These changes include (but not limited to) adding colliders, modifying their meshes and adding scripts for interaction. Once you have purchased the Assets above from the Unity3D store, please send us a receipt of your purchase and we will provide you with the modified Assets. These consists of two folders: Complete_Home_Interior_Pack and Humanoid Models which you will place inside the Assets folder. Please note that Cornell _does not own these Assets_ and we therefore request you to read the term and conditions for these Assets on their website.
+These Assets were modified by us to make them interactive and usable. These changes include (but not limited to) adding colliders, modifying their meshes and adding scripts for interaction. Once you have purchased the Assets above from the Unity3D store, please send us a receipt of your purchase at *dm644@cornell.edu* and we will provide you with the modified Assets. These consists of two folders: Complete_Home_Interior_Pack and Humanoid Models which you will place inside the Assets folder. Please note that Cornell _does not own these Assets_ and we therefore request you to read the term and conditions for these Assets on their website.
 
 If you don't know how to use Unity3D platform then [this](https://docs.unity3d.com/Manual/index.html) is a good place to start. You can also ask questions on the [Unity3D forum](https://forum.unity.com/). Unity3D uses C# programming language and all the programming logic for CHALET is provided using these C# scripts. These can be found inside Assets/Scripts.
  
@@ -25,3 +25,5 @@ CHALET builds come in three different types:
 3) **Socket Client:** Coming Soon
 
 # Using Text-To-Traj Crowdsourcing Platform
+
+Coming Soon
