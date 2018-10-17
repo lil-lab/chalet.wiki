@@ -2,7 +2,7 @@ This Wiki describes how to use the CHALET Version 0.1 release including builds a
 
 # Working with the CHALET source code
 
-CHALET is built on top of [Unity3D 5.4.1](https://unity3d.com/) which is a powerful and widely used game development platform. A personal version of Unity3D is provided for free on their website. We further used three Assets that contain objects (e.g., cups, stove, human) provided at the link below:
+CHALET is built using [Unity3D 5.4.1](https://unity3d.com/), a widely used game development platform. A personal version of Unity3D is provided for free on their website. We use three assets that contain various objects (e.g., cups, stove, human):
 
 a) [Nekobolt Home Interior Pack V3](https://assetstore.unity.com/packages/3d/props/interior/complete-home-interior-pack-31049) available for ~ $30
      
@@ -10,7 +10,7 @@ b) [Model of a Man](https://assetstore.unity.com/packages/3d/characters/humanoid
 
 c) [Model of a Woman](https://assetstore.unity.com/packages/3d/characters/humanoids/modern-female-professional-secretary-44429) available for free
 
-These Assets were modified by us to make them interactive and usable. These changes include (but not limited to) adding colliders, modifying their meshes and adding scripts for interaction. Once you have purchased the Assets above from the Unity3D store, please send us a receipt of your purchase at *chalet-3d@googlegroups.com* and we will provide you with the modified Assets. These consists of two folders: Complete_Home_Interior_Pack and Humanoid Models which you will place inside the Assets folder. Please note that these assets are under the Unity Asset Store license. We request that you review this license, and assume that you agree to its terms when asking for the assets. Cornell University is not liable for failure to abide by term and conditions for the use of these Assets or the Unity3D platform.
+We modified these assets to add interaction, including by  adding colliders, modifying  meshes, and adding scripts for interaction. Once you have purchased the assets above from the Unity3D store, please send us a copy of the receipt to *chalet-3d@googlegroups.com*, and we will provide you with the modified assets. These include two folders: Complete_Home_Interior_Pack and Humanoid Models, which you will place inside the Assets folder. These assets are under the Unity Asset Store license. We request that you review this license, and assume that you agree to its terms when asking for the assets. Cornell University is not liable for failure to abide by term and conditions for the use of these Assets or the Unity3D platform.
 
 The Unity3D [documentation](https://docs.unity3d.com/Manual/index.html) and the [forums](https://forum.unity.com/) are a good place to start with Unity3D. Unity3D uses C# programming language and all the programming logic for CHALET is provided using C# scripts. The C# code can be found inside Assets/Scripts. If you are not familiar with C#, Microsoft provides a [quick start guide](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/).
  
