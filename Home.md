@@ -24,6 +24,8 @@ CHALET builds come in three different types:
 
 3) **Socket Client:** Coming Soon
 
-# Working with the Text-To-Traj Crowdsourcing Platform
+# Working with the Text-To-Traj Platform
+
+Text-To-Traj (T3) is a crowdsourcing platform which is designed to use CHALET builds for the purpose of collecting instructions, trajectory and being able to replay the trajectories. It is build in ruby-on-rails and provides extensive support for admin facilities, being able to visualize the data and comes with readymade website. If you are not familiar with Ruby-on-Rails then please see [https://rubyonrails.org/](https://rubyonrails.org/).
 
 Coming Soon
