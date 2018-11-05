@@ -26,6 +26,4 @@ CHALET builds come in three different types:
 
 # Working with the Text-To-Traj Platform
 
-Text-To-Traj (T3) is a crowdsourcing platform which is designed to use CHALET builds for the purpose of collecting instructions, trajectory and being able to replay the trajectories. It is build in ruby-on-rails and provides extensive support for admin facilities, being able to visualize the data and comes with readymade website. If you are not familiar with Ruby-on-Rails then please see [https://rubyonrails.org/](https://rubyonrails.org/).
-
-Coming Soon
+Text-To-Traj (T3) is a crowdsourcing platform which is designed to use CHALET builds for the purpose of collecting instructions, trajectory and being able to replay the trajectories. It is build in ruby-on-rails and provides extensive support for admin facilities, being able to visualize the data and comes with readymade website. If you are not familiar with Ruby-on-Rails then please see [https://rubyonrails.org/](https://rubyonrails.org/). T3 can be hosted on a server and links can be shared on crowdsourcing website. T3 was used to collect the CHAI dataset [Misra EMNLP 2018](http://www.cs.cornell.edu/~dkm/papers/mbbnsa-emnlp.2018.pdf).
